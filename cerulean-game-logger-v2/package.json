@@ -1,0 +1,17 @@
+{
+  "name": "cerulean-game-logger",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Cerulean Game Logger v2: Vercel telemetry logger with a Python setup script and a Hello World root page.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "serve": "node scripts/local-server.cjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
